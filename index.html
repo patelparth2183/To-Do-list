@@ -4,8 +4,23 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <link rel="stylesheet" href="src/css/output.css">
 </head>
-<body>
+<body class="h-screen flex justify-center bg-gray-400">
+    <div class="container py-25">
+        <h1 class="text-center text-4xl font-semibold mb-7">To Do List</h1>
+        <div class="todo flex gap-2.5 items-center justify-center mb-7.5 w-full">
+            <input id="todo-input" class="w-full bg-white rounded-sm border-[rgba(0,0,0,0.1)] border border-solid text-[18px] text-black leading-7 py-2.5 px-4 focus:outline-0 active:outline-0" type="text">
+            <button id="todo-submit-btn" class="text-[16px] leading-4 h-12 w-12 bg-white text-black rounded-sm hover:bg-black hover:text-white"><i class="fa-solid fa-check"></i></button>
+        </div>
+
+        <div class="todo-list">
+             
+        </div>
+    </div>
     
+    <script src="js/script.js"></script>
 </body>
 </html>

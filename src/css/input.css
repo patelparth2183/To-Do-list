@@ -1,0 +1,17 @@
+@import "tailwindcss";
+
+.container {
+    @apply max-w-191.75 px-3.75 mx-auto;
+}
+
+.remove-btn {
+    @apply p-1.25 rounded-sm bg-black text-white hover:bg-white hover:text-black relative z-1;
+}
+
+.main-item {
+    @apply flex gap-2.5 items-center mb-1 last:mb-0;
+}
+
+.todo-text {
+    @apply bg-black text-white text-[16px] leading-6 p-1.25 w-full rounded-sm;
+}
